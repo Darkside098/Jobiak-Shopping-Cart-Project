@@ -1,0 +1,178 @@
+2026-01-12T05:24:13.542Z [INFO]: Server running on port 2322
+2026-01-12T05:25:03.667Z [INFO]: Login attempt for username: Ajax88
+2026-01-12T05:25:03.830Z [INFO]: Login successful for username: Ajax88
+2026-01-12T05:47:12.163Z [INFO]: Server running on port 2322
+2026-01-12T05:55:59.634Z [INFO]: Product 695b60e60d9e6fffc016e25c added to cart by user Ajax88
+2026-01-12T05:58:22.695Z [INFO]: Product 695e4d28bcc11505960c1407 added to cart by user Ajax88
+2026-01-12T05:59:01.665Z [INFO]: Checkout SUCCESS for user Ajax88, amount: 4499
+2026-01-13T04:38:39.351Z [INFO]: Server running on port 2322
+2026-01-19T04:31:48.783Z [INFO]: Server running on port 2322
+2026-01-19T06:19:41.437Z [INFO]: Login attempt for username: Ajax88
+2026-01-19T06:19:41.611Z [WARN]: Invalid password for username: Ajax88
+2026-01-19T06:19:55.181Z [INFO]: Login attempt for username: Ajax88
+2026-01-19T06:19:55.347Z [INFO]: Login successful for username: Ajax88
+2026-01-19T06:33:25.939Z [INFO]: Server running on port 2322
+2026-01-19T06:33:32.254Z [INFO]: Login attempt for username: Ajax88
+2026-01-19T06:33:32.424Z [INFO]: Login successful for username: Ajax88
+2026-01-20T09:25:14.532Z [INFO]: Signup attempt for username: Ajax88
+2026-01-20T09:25:14.533Z [WARN]: Signup failed - missing fields
+2026-01-20T09:26:18.405Z [INFO]: Signup attempt for username: Ajaxxx
+2026-01-20T09:26:18.545Z [INFO]: Signup successful for username: Ajaxxx
+2026-01-20T09:26:49.742Z [INFO]: Login attempt for username: Ajaxxx
+2026-01-20T09:26:49.846Z [INFO]: Login successful for username: Ajaxxx
+2026-01-20T09:49:57.306Z [INFO]: Signup attempt for username: testuser_1768902597216
+2026-01-20T09:49:57.370Z [INFO]: Signup successful for username: testuser_1768902597216
+2026-01-20T09:49:57.378Z [INFO]: Login attempt for username: testuser_1768902597216
+2026-01-20T09:49:57.432Z [INFO]: Login successful for username: testuser_1768902597216
+2026-01-20T10:42:53.522Z [WARN]: Product add failed - missing fields
+2026-01-20T10:42:53.800Z [INFO]: Signup attempt for username: testuser_1768905773727
+2026-01-20T10:42:53.883Z [INFO]: Signup successful for username: testuser_1768905773727
+2026-01-20T10:42:53.902Z [INFO]: Login attempt for username: testuser_1768905773727
+2026-01-20T10:42:53.980Z [INFO]: Login successful for username: testuser_1768905773727
+2026-01-20T10:46:55.774Z [INFO]: Signup attempt for username: testuser_1768906015719
+2026-01-20T10:46:55.841Z [INFO]: Signup successful for username: testuser_1768906015719
+2026-01-20T10:46:55.850Z [INFO]: Login attempt for username: testuser_1768906015719
+2026-01-20T10:46:55.907Z [WARN]: Product add failed - missing fields
+2026-01-20T10:46:55.917Z [INFO]: Login successful for username: testuser_1768906015719
+2026-01-20T11:03:35.520Z [WARN]: Product add failed - missing fields
+2026-01-20T11:03:35.767Z [INFO]: Signup attempt for username: testuser_1768907015695
+2026-01-20T11:03:35.846Z [INFO]: Signup successful for username: testuser_1768907015695
+2026-01-20T11:03:35.858Z [INFO]: Login attempt for username: testuser_1768907015695
+2026-01-20T11:03:35.924Z [INFO]: Login successful for username: testuser_1768907015695
+2026-01-20T11:03:49.317Z [WARN]: Product add failed - missing fields
+2026-01-20T11:03:49.545Z [INFO]: Signup attempt for username: testuser_1768907029477
+2026-01-20T11:03:49.616Z [INFO]: Signup successful for username: testuser_1768907029477
+2026-01-20T11:03:49.621Z [INFO]: Login attempt for username: testuser_1768907029477
+2026-01-20T11:03:49.685Z [INFO]: Login successful for username: testuser_1768907029477
+2026-01-22T04:48:07.171Z [INFO]: Login attempt for username: Ajaxxx
+2026-01-22T04:48:07.309Z [INFO]: Login successful for username: Ajaxxx
+2026-01-27T04:38:00.002Z [INFO]: Signup attempt for username: testuser_1769488679839
+2026-01-27T04:38:00.058Z [WARN]: Product add failed - missing fields
+2026-01-27T04:38:00.208Z [INFO]: Signup successful for username: testuser_1769488679839
+2026-01-27T04:38:00.224Z [INFO]: Login attempt for username: testuser_1769488679839
+2026-01-27T04:38:00.364Z [INFO]: Login successful for username: testuser_1769488679839
+2026-01-27T05:05:38.086Z [WARN]: Product add failed - missing fields
+2026-01-27T05:07:05.773Z [WARN]: Product add failed - missing fields
+2026-01-27T05:07:06.080Z [INFO]: Signup attempt for username: testuser_1769490425959
+2026-01-27T05:07:06.243Z [INFO]: Signup successful for username: testuser_1769490425959
+2026-01-27T05:07:06.262Z [INFO]: Login attempt for username: testuser_1769490425959
+2026-01-27T05:07:06.393Z [INFO]: Login successful for username: testuser_1769490425959
+2026-01-27T05:12:49.046Z [WARN]: Product add failed - missing fields
+2026-01-27T05:12:49.068Z [INFO]: Signup attempt for username: testuser_1769490768950
+2026-01-27T05:12:49.219Z [INFO]: Signup successful for username: testuser_1769490768950
+2026-01-27T05:12:49.240Z [INFO]: Login attempt for username: testuser_1769490768950
+2026-01-27T05:12:49.373Z [INFO]: Login successful for username: testuser_1769490768950
+2026-01-27T05:13:48.038Z [WARN]: Product add failed - missing fields
+2026-01-27T05:13:48.083Z [INFO]: Signup attempt for username: testuser_1769490827885
+2026-01-27T05:13:48.252Z [INFO]: Signup successful for username: testuser_1769490827885
+2026-01-27T05:13:48.269Z [INFO]: Login attempt for username: testuser_1769490827885
+2026-01-27T05:13:48.416Z [INFO]: Login successful for username: testuser_1769490827885
+2026-01-27T05:47:38.387Z [WARN]: Product add failed - missing fields
+2026-01-27T05:47:38.408Z [INFO]: Signup attempt for username: testuser_1769492858258
+2026-01-27T05:47:38.593Z [INFO]: Signup successful for username: testuser_1769492858258
+2026-01-27T05:47:38.625Z [INFO]: Login attempt for username: testuser_1769492858258
+2026-01-27T05:47:38.796Z [INFO]: Login successful for username: testuser_1769492858258
+2026-01-27T06:10:38.643Z [INFO]: Login attempt for username: Ajaxxx
+2026-01-27T06:10:38.873Z [INFO]: Login successful for username: Ajaxxx
+2026-01-27T06:28:02.247Z [WARN]: Product add failed - missing fields
+2026-01-27T06:28:02.360Z [INFO]: Signup attempt for username: testuser_1769495282309
+2026-01-27T06:28:02.428Z [INFO]: Signup successful for username: testuser_1769495282309
+2026-01-27T06:28:02.436Z [INFO]: Login attempt for username: testuser_1769495282309
+2026-01-27T06:28:02.501Z [INFO]: Login successful for username: testuser_1769495282309
+2026-01-27T06:28:02.519Z [INFO]: User logged out
+2026-01-27T06:33:57.199Z [WARN]: Product add failed - missing fields
+2026-01-27T06:33:57.277Z [INFO]: Signup attempt for username: testuser_1769495637228
+2026-01-27T06:33:57.340Z [INFO]: Signup successful for username: testuser_1769495637228
+2026-01-27T06:33:57.349Z [INFO]: Login attempt for username: testuser_1769495637228
+2026-01-27T06:33:57.406Z [INFO]: Login successful for username: testuser_1769495637228
+2026-01-27T06:33:57.417Z [WARN]: Delete failed - user not found: testuser_1769495637228
+2026-01-27T06:33:57.426Z [INFO]: User logged out
+2026-01-27T06:51:09.026Z [INFO]: Signup attempt for username: testuser_1769496668959
+2026-01-27T06:51:09.086Z [INFO]: Signup successful for username: testuser_1769496668959
+2026-01-27T06:51:09.094Z [INFO]: Login attempt for username: testuser_1769496668959
+2026-01-27T06:51:09.154Z [INFO]: Login successful for username: testuser_1769496668959
+2026-01-27T06:51:09.178Z [INFO]: Account deleted for username: testuser_1769496668959_updated
+2026-01-27T06:51:09.185Z [INFO]: User logged out
+2026-01-27T06:51:09.381Z [WARN]: Product add failed - missing fields
+2026-01-27T09:52:57.118Z [INFO]: Signup attempt for username: testuser_1769507577050
+2026-01-27T09:52:57.163Z [WARN]: Product add failed - missing fields
+2026-01-27T09:52:57.190Z [INFO]: Signup attempt for username: testuser_1769507577173
+2026-01-27T09:52:57.237Z [INFO]: Signup successful for username: testuser_1769507577050
+2026-01-27T09:52:57.244Z [INFO]: Login attempt for username: testuser_1769507577050
+2026-01-27T09:52:57.252Z [INFO]: Signup successful for username: testuser_1769507577173
+2026-01-27T09:52:57.258Z [INFO]: Login attempt for username: testuser_1769507577173
+2026-01-27T09:52:57.306Z [INFO]: Login successful for username: testuser_1769507577050
+2026-01-27T09:52:57.319Z [INFO]: Login successful for username: testuser_1769507577173
+2026-01-27T09:52:57.324Z [WARN]: Product add failed - missing fields
+2026-01-27T09:52:57.334Z [INFO]: Account deleted for username: testuser_1769507577050_updated
+2026-01-27T09:52:57.339Z [INFO]: User logged out
+2026-01-27T09:55:11.353Z [INFO]: Signup attempt for username: testuser_1769507711305
+2026-01-27T09:55:11.361Z [WARN]: Product add failed - missing fields
+2026-01-27T09:55:11.417Z [INFO]: Signup successful for username: testuser_1769507711305
+2026-01-27T09:55:11.425Z [INFO]: Login attempt for username: testuser_1769507711305
+2026-01-27T09:55:11.483Z [INFO]: Login successful for username: testuser_1769507711305
+2026-01-27T09:55:11.495Z [INFO]: Account deleted for username: testuser_1769507711305_updated
+2026-01-27T09:55:11.495Z [INFO]: Signup attempt for username: testuser_1769507711479
+2026-01-27T09:55:11.498Z [INFO]: User logged out
+2026-01-27T09:55:11.558Z [INFO]: Signup successful for username: testuser_1769507711479
+2026-01-27T09:55:11.564Z [INFO]: Login attempt for username: testuser_1769507711479
+2026-01-27T09:55:11.620Z [INFO]: Login successful for username: testuser_1769507711479
+2026-01-27T09:55:11.625Z [WARN]: Product add failed - missing fields
+2026-01-27T10:19:33.495Z [INFO]: Signup attempt for username: testuser_1769509173479
+2026-01-27T10:19:33.554Z [INFO]: Signup successful for username: testuser_1769509173479
+2026-01-27T10:19:33.560Z [INFO]: Login attempt for username: testuser_1769509173479
+2026-01-27T10:19:33.616Z [INFO]: Login successful for username: testuser_1769509173479
+2026-01-27T10:19:33.790Z [INFO]: Signup attempt for username: testuser_1769509173774
+2026-01-27T10:19:33.845Z [INFO]: Signup successful for username: testuser_1769509173774
+2026-01-27T10:19:33.850Z [INFO]: Login attempt for username: testuser_1769509173774
+2026-01-27T10:19:33.907Z [INFO]: Login successful for username: testuser_1769509173774
+2026-01-27T10:19:33.922Z [INFO]: Account deleted for username: testuser_1769509173774_updated
+2026-01-27T10:19:33.926Z [INFO]: User logged out
+2026-01-27T10:19:34.065Z [WARN]: Product add failed - missing fields
+2026-01-27T10:20:11.568Z [INFO]: Signup attempt for username: testuser_1769509211553
+2026-01-27T10:20:11.630Z [INFO]: Signup successful for username: testuser_1769509211553
+2026-01-27T10:20:11.635Z [INFO]: Login attempt for username: testuser_1769509211553
+2026-01-27T10:20:11.692Z [INFO]: Login successful for username: testuser_1769509211553
+2026-01-27T10:20:11.714Z [INFO]: Product 6978915b985e22931dff2f3b added to cart by user testuser_1769509211553
+2026-01-27T10:20:11.734Z [INFO]: Cart item 6978915b985e22931dff2f3c removed by user testuser_1769509211553
+2026-01-27T10:20:11.886Z [INFO]: Signup attempt for username: testuser_1769509211870
+2026-01-27T10:20:11.942Z [INFO]: Signup successful for username: testuser_1769509211870
+2026-01-27T10:20:11.946Z [INFO]: Login attempt for username: testuser_1769509211870
+2026-01-27T10:20:12.008Z [INFO]: Login successful for username: testuser_1769509211870
+2026-01-27T10:20:12.023Z [INFO]: Account deleted for username: testuser_1769509211870_updated
+2026-01-27T10:20:12.026Z [INFO]: User logged out
+2026-01-27T10:20:12.172Z [WARN]: Product add failed - missing fields
+2026-01-27T11:09:05.645Z [INFO]: Signup attempt for username: testuser_1769512145626
+2026-01-27T11:09:05.712Z [INFO]: Signup successful for username: testuser_1769512145626
+2026-01-27T11:09:05.718Z [INFO]: Login attempt for username: testuser_1769512145626
+2026-01-27T11:09:05.782Z [INFO]: Login successful for username: testuser_1769512145626
+2026-01-27T11:09:05.793Z [INFO]: Product 69789cd16e50590ef18068b4 added to cart by user testuser_1769512145626
+2026-01-27T11:09:05.816Z [INFO]: Cart item 69789cd16e50590ef18068b5 removed by user testuser_1769512145626
+2026-01-27T11:09:05.999Z [INFO]: Signup attempt for username: testuser_1769512145982
+2026-01-27T11:09:06.060Z [INFO]: Signup successful for username: testuser_1769512145982
+2026-01-27T11:09:06.065Z [INFO]: Login attempt for username: testuser_1769512145982
+2026-01-27T11:09:06.127Z [INFO]: Login successful for username: testuser_1769512145982
+2026-01-27T11:09:06.141Z [INFO]: Account deleted for username: testuser_1769512145982_updated
+2026-01-27T11:09:06.145Z [INFO]: User logged out
+2026-01-27T11:09:06.333Z [INFO]: Product added: Test Product
+2026-01-27T11:09:06.339Z [WARN]: Product add failed - missing fields
+2026-01-27T11:09:06.343Z [WARN]: Product add failed - missing fields
+2026-01-27T11:09:06.347Z [WARN]: Product add failed - missing fields
+2026-01-28T04:49:33.093Z [INFO]: Signup attempt for username: testuser_1769575773024
+2026-01-28T04:49:33.097Z [INFO]: Signup attempt for username: testuser_1769575773080
+2026-01-28T04:49:33.099Z [INFO]: Product added: Test Product
+2026-01-28T04:49:33.108Z [WARN]: Product add failed - missing fields
+2026-01-28T04:49:33.111Z [WARN]: Product add failed - missing fields
+2026-01-28T04:49:33.115Z [WARN]: Product add failed - missing fields
+2026-01-28T04:49:33.157Z [INFO]: Signup successful for username: testuser_1769575773024
+2026-01-28T04:49:33.160Z [INFO]: Signup successful for username: testuser_1769575773080
+2026-01-28T04:49:33.164Z [INFO]: Login attempt for username: testuser_1769575773024
+2026-01-28T04:49:33.167Z [INFO]: Login attempt for username: testuser_1769575773080
+2026-01-28T04:49:33.224Z [INFO]: Login successful for username: testuser_1769575773024
+2026-01-28T04:49:33.225Z [INFO]: Login successful for username: testuser_1769575773080
+2026-01-28T04:49:33.238Z [INFO]: Account deleted for username: testuser_1769575773024_updated
+2026-01-28T04:49:33.239Z [INFO]: Product 6979955d4bb9be01c57d1893 added to cart by user testuser_1769575773080
+2026-01-28T04:49:33.242Z [INFO]: User logged out
+2026-01-28T04:49:33.258Z [INFO]: Cart item 6979955d4bb9be01c57d1894 removed by user testuser_1769575773080
+2026-01-30T08:31:48.118Z [ERROR]: Excel upload failed Cannot read properties of undefined (reading 'Products')
+2026-01-30T08:37:12.548Z [ERROR]: Excel upload failed Cannot read properties of undefined (reading 'Products')

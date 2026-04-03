@@ -1,0 +1,726 @@
+2026-02-10 16:39:54 [INFO]: Signup attempt for username: testuser_1770721794189
+2026-02-10 16:39:54 [INFO]: Signup attempt for username: testuser_1770721794234
+2026-02-10 16:39:54 [INFO]: 200 Signup successful for username: testuser_1770721794234
+2026-02-10 16:39:54 [INFO]: 200 Signup successful for username: testuser_1770721794189
+2026-02-10 16:39:54 [INFO]: 400 Login attempt for username: testuser_1770721794234
+2026-02-10 16:39:54 [INFO]: 400 Login attempt for username: testuser_1770721794189
+2026-02-10 16:39:54 [INFO]: Login successful for username: testuser_1770721794234
+2026-02-10 16:39:54 [INFO]: Login successful for username: testuser_1770721794189
+2026-02-10 16:39:54 [INFO]:  200 Product 698b12021c06c335ab36ff24 added to cart by user testuser_1770721794234
+2026-02-10 16:39:54 [INFO]: Account deleted for username: testuser_1770721794189_updated
+2026-02-10 16:39:54 [INFO]: 200 User logged out
+2026-02-10 16:39:54 [INFO]: Cart item 698b12021c06c335ab36ff25 removed by user testuser_1770721794234
+2026-02-10 16:59:55 [INFO]: Signup attempt for username: testuser_1770722995777
+2026-02-10 16:59:55 [INFO]: Signup attempt for username: testuser_1770722995722
+2026-02-10 16:59:55 [INFO]: 200 Signup successful for username: testuser_1770722995777
+2026-02-10 16:59:55 [INFO]: 200 Signup successful for username: testuser_1770722995722
+2026-02-10 16:59:55 [INFO]: 400 Login attempt for username: testuser_1770722995777
+2026-02-10 16:59:55 [INFO]: 400 Login attempt for username: testuser_1770722995722
+2026-02-10 16:59:55 [INFO]: Login successful for username: testuser_1770722995777
+2026-02-10 16:59:55 [INFO]: Login successful for username: testuser_1770722995722
+2026-02-10 16:59:55 [INFO]:  200 Product 698b16b3e57f6b5eb552f275 added to cart by user testuser_1770722995777
+2026-02-10 16:59:55 [INFO]: Account deleted for username: testuser_1770722995722_updated
+2026-02-10 16:59:55 [INFO]: 200 User logged out
+2026-02-10 16:59:55 [INFO]: Cart item 698b16b3e57f6b5eb552f276 removed by user testuser_1770722995777
+2026-02-10 17:00:23 [INFO]: Signup attempt for username: testuser_1770723023460
+2026-02-10 17:00:23 [INFO]: Signup attempt for username: testuser_1770723023434
+2026-02-10 17:00:23 [INFO]: 200 Signup successful for username: testuser_1770723023460
+2026-02-10 17:00:23 [INFO]: 400 Login attempt for username: testuser_1770723023460
+2026-02-10 17:00:23 [INFO]: 200 Signup successful for username: testuser_1770723023434
+2026-02-10 17:00:23 [INFO]: 400 Login attempt for username: testuser_1770723023434
+2026-02-10 17:00:23 [INFO]: Login successful for username: testuser_1770723023460
+2026-02-10 17:00:23 [INFO]: Login successful for username: testuser_1770723023434
+2026-02-10 17:00:23 [INFO]:  200 Product 698b16cfffe59afd016e8d59 added to cart by user testuser_1770723023460
+2026-02-10 17:00:23 [INFO]: Account deleted for username: testuser_1770723023434_updated
+2026-02-10 17:00:23 [INFO]: Cart item 698b16cfffe59afd016e8d5a removed by user testuser_1770723023460
+2026-02-10 17:00:23 [INFO]: 200 User logged out
+2026-02-10 17:02:26 [INFO]: Signup attempt for username: testuser_1770723145997
+2026-02-10 17:02:26 [INFO]: 200 Signup successful for username: testuser_1770723145997
+2026-02-10 17:02:26 [INFO]: 400 Login attempt for username: testuser_1770723145997
+2026-02-10 17:02:26 [INFO]: Login successful for username: testuser_1770723145997
+2026-02-10 17:02:26 [INFO]:  200 Product 698b174aa07c081eb6bf51b3 added to cart by user testuser_1770723145997
+2026-02-10 17:02:26 [INFO]: Cart item 698b174aa07c081eb6bf51b4 removed by user testuser_1770723145997
+2026-02-10 17:02:26 [INFO]: Signup attempt for username: testuser_1770723146403
+2026-02-10 17:02:26 [INFO]: 200 Signup successful for username: testuser_1770723146403
+2026-02-10 17:02:26 [INFO]: 400 Login attempt for username: testuser_1770723146403
+2026-02-10 17:02:26 [INFO]: Login successful for username: testuser_1770723146403
+2026-02-10 17:02:26 [INFO]: Account deleted for username: testuser_1770723146403_updated
+2026-02-10 17:02:26 [INFO]: 200 User logged out
+2026-02-10 17:02:45 [INFO]: Signup attempt for username: testuser_1770723165050
+2026-02-10 17:02:45 [INFO]: 200 Signup successful for username: testuser_1770723165050
+2026-02-10 17:02:45 [INFO]: 400 Login attempt for username: testuser_1770723165050
+2026-02-10 17:02:45 [INFO]: Login successful for username: testuser_1770723165050
+2026-02-10 17:02:45 [INFO]:  200 Product 698b175d444dffe13d7bc7b5 added to cart by user testuser_1770723165050
+2026-02-10 17:02:45 [INFO]: Cart item 698b175d444dffe13d7bc7b6 removed by user testuser_1770723165050
+2026-02-10 17:02:45 [INFO]: Signup attempt for username: testuser_1770723165424
+2026-02-10 17:02:45 [INFO]: 200 Signup successful for username: testuser_1770723165424
+2026-02-10 17:02:45 [INFO]: 400 Login attempt for username: testuser_1770723165424
+2026-02-10 17:02:45 [INFO]: Login successful for username: testuser_1770723165424
+2026-02-10 17:02:45 [INFO]: Account deleted for username: testuser_1770723165424_updated
+2026-02-10 17:02:45 [INFO]: 200 User logged out
+2026-02-10 17:02:58 [INFO]: Signup attempt for username: testuser_1770723178479
+2026-02-10 17:02:58 [INFO]: 200 Signup successful for username: testuser_1770723178479
+2026-02-10 17:02:58 [INFO]: 400 Login attempt for username: testuser_1770723178479
+2026-02-10 17:02:58 [INFO]: Login successful for username: testuser_1770723178479
+2026-02-10 17:02:58 [INFO]:  200 Product 698b176a6572c1e62b236df9 added to cart by user testuser_1770723178479
+2026-02-10 17:02:58 [INFO]: Cart item 698b176a6572c1e62b236dfa removed by user testuser_1770723178479
+2026-02-10 17:02:58 [INFO]: Signup attempt for username: testuser_1770723178859
+2026-02-10 17:02:58 [INFO]: 200 Signup successful for username: testuser_1770723178859
+2026-02-10 17:02:58 [INFO]: 400 Login attempt for username: testuser_1770723178859
+2026-02-10 17:02:59 [INFO]: Login successful for username: testuser_1770723178859
+2026-02-10 17:02:59 [INFO]: Account deleted for username: testuser_1770723178859_updated
+2026-02-10 17:02:59 [INFO]: 200 User logged out
+2026-02-10 17:39:05 [INFO]: Signup attempt for username: testuser_1770725345705
+2026-02-10 17:39:05 [INFO]: 200 Signup successful for username: testuser_1770725345705
+2026-02-10 17:39:05 [INFO]: 400 Login attempt for username: testuser_1770725345705
+2026-02-10 17:39:05 [INFO]: Login successful for username: testuser_1770725345705
+2026-02-10 17:39:05 [INFO]:  200 Product 698b1fe1097ab463a5070d0b added to cart by user testuser_1770725345705
+2026-02-10 17:39:05 [INFO]: Cart item 698b1fe1097ab463a5070d0c removed by user testuser_1770725345705
+2026-02-10 17:39:06 [INFO]: Signup attempt for username: testuser_1770725346075
+2026-02-10 17:39:06 [INFO]: 200 Signup successful for username: testuser_1770725346075
+2026-02-10 17:39:06 [INFO]: 400 Login attempt for username: testuser_1770725346075
+2026-02-10 17:39:06 [INFO]: Login successful for username: testuser_1770725346075
+2026-02-10 17:39:06 [INFO]: Account deleted for username: testuser_1770725346075_updated
+2026-02-10 17:39:06 [INFO]: 200 User logged out
+2026-02-10 17:39:44 [INFO]: Signup attempt for username: testuser_1770725384586
+2026-02-10 17:39:44 [INFO]: 200 Signup successful for username: testuser_1770725384586
+2026-02-10 17:39:44 [INFO]: 400 Login attempt for username: testuser_1770725384586
+2026-02-10 17:39:44 [INFO]: Login successful for username: testuser_1770725384586
+2026-02-10 17:39:44 [INFO]:  200 Product 698b200809fc885b4026f532 added to cart by user testuser_1770725384586
+2026-02-10 17:39:44 [INFO]: Cart item 698b200809fc885b4026f533 removed by user testuser_1770725384586
+2026-02-10 17:39:44 [INFO]: Signup attempt for username: testuser_1770725384958
+2026-02-10 17:39:45 [INFO]: 200 Signup successful for username: testuser_1770725384958
+2026-02-10 17:39:45 [INFO]: 400 Login attempt for username: testuser_1770725384958
+2026-02-10 17:39:45 [INFO]: Login successful for username: testuser_1770725384958
+2026-02-10 17:39:45 [INFO]: Account deleted for username: testuser_1770725384958_updated
+2026-02-10 17:39:45 [INFO]: 200 User logged out
+2026-02-10 17:42:49 [INFO]: Signup attempt for username: testuser_1770725569094
+2026-02-10 17:42:49 [INFO]: 200 Signup successful for username: testuser_1770725569094
+2026-02-10 17:42:49 [INFO]: 400 Login attempt for username: testuser_1770725569094
+2026-02-10 17:42:49 [INFO]: Login successful for username: testuser_1770725569094
+2026-02-10 17:42:49 [INFO]:  200 Product 698b20c1af776f4bcf414cd8 added to cart by user testuser_1770725569094
+2026-02-10 17:42:49 [INFO]: Cart item 698b20c1af776f4bcf414cd9 removed by user testuser_1770725569094
+2026-02-10 17:42:49 [INFO]: Signup attempt for username: testuser_1770725569451
+2026-02-10 17:42:49 [INFO]: 200 Signup successful for username: testuser_1770725569451
+2026-02-10 17:42:49 [INFO]: 400 Login attempt for username: testuser_1770725569451
+2026-02-10 17:42:49 [INFO]: Login successful for username: testuser_1770725569451
+2026-02-10 17:42:49 [INFO]: Account deleted for username: testuser_1770725569451_updated
+2026-02-10 17:42:49 [INFO]: 200 User logged out
+2026-02-10 17:55:37 [INFO]: Signup attempt for username: testuser_1770726337450
+2026-02-10 17:55:37 [INFO]: Signup attempt for username: testuser_1770726337504
+2026-02-10 17:55:37 [INFO]: 200 Signup successful for username: testuser_1770726337450
+2026-02-10 17:55:37 [INFO]: 400 Login attempt for username: testuser_1770726337450
+2026-02-10 17:55:37 [INFO]: 200 Signup successful for username: testuser_1770726337504
+2026-02-10 17:55:37 [INFO]: 400 Login attempt for username: testuser_1770726337504
+2026-02-10 17:55:37 [INFO]: Login successful for username: testuser_1770726337450
+2026-02-10 17:55:37 [INFO]: Account deleted for username: testuser_1770726337450_updated
+2026-02-10 17:55:37 [INFO]: 200 User logged out
+2026-02-10 17:55:37 [INFO]: Login successful for username: testuser_1770726337504
+2026-02-10 17:55:37 [INFO]:  200 Product 698b23c1d11f2dfed6ea0efc added to cart by user testuser_1770726337504
+2026-02-10 17:55:37 [INFO]: Cart item 698b23c1d11f2dfed6ea0efd removed by user testuser_1770726337504
+2026-02-11 10:08:13 [INFO]: Signup attempt for username: testuser_1770784693633
+2026-02-11 10:08:13 [INFO]: Signup attempt for username: testuser_1770784693694
+2026-02-11 10:08:13 [INFO]: 200 Signup successful for username: testuser_1770784693694
+2026-02-11 10:08:13 [INFO]: 200 Signup successful for username: testuser_1770784693633
+2026-02-11 10:08:13 [INFO]: 400 Login attempt for username: testuser_1770784693694
+2026-02-11 10:08:13 [INFO]: 400 Login attempt for username: testuser_1770784693633
+2026-02-11 10:08:13 [INFO]: Login successful for username: testuser_1770784693694
+2026-02-11 10:08:13 [INFO]: Login successful for username: testuser_1770784693633
+2026-02-11 10:08:13 [INFO]: Account deleted for username: testuser_1770784693633_updated
+2026-02-11 10:08:13 [INFO]:  200 Product 698c07b52fb1a96f61dbac47 added to cart by user testuser_1770784693694
+2026-02-11 10:08:13 [INFO]: 200 User logged out
+2026-02-11 10:08:13 [INFO]: Cart item 698c07b52fb1a96f61dbac48 removed by user testuser_1770784693694
+2026-02-11 11:31:22 [INFO]: Signup attempt for username: testuser_1770789682460
+2026-02-11 11:31:22 [INFO]: Signup attempt for username: testuser_1770789682596
+2026-02-11 11:31:22 [INFO]: 200 Signup successful for username: testuser_1770789682596
+2026-02-11 11:31:22 [INFO]: 200 Signup successful for username: testuser_1770789682460
+2026-02-11 11:31:22 [INFO]: 400 Login attempt for username: testuser_1770789682460
+2026-02-11 11:31:22 [INFO]: 400 Login attempt for username: testuser_1770789682596
+2026-02-11 11:31:23 [INFO]: Login successful for username: testuser_1770789682596
+2026-02-11 11:31:23 [INFO]: Login successful for username: testuser_1770789682460
+2026-02-11 11:31:23 [INFO]: Account deleted for username: testuser_1770789682460_updated
+2026-02-11 11:31:23 [INFO]: 200 User logged out
+2026-02-11 11:31:23 [INFO]:  200 Product 698c1b33ae19823f6b17a670 added to cart by user testuser_1770789682596
+2026-02-11 11:31:23 [INFO]: Cart item 698c1b33ae19823f6b17a671 removed by user testuser_1770789682596
+2026-02-11 11:42:29 [INFO]: Signup attempt for username: testuser_1770790349239
+2026-02-11 11:42:29 [INFO]: Signup attempt for username: testuser_1770790349391
+2026-02-11 11:42:29 [INFO]: 200 Signup successful for username: testuser_1770790349239
+2026-02-11 11:42:29 [INFO]: 200 Signup successful for username: testuser_1770790349391
+2026-02-11 11:42:29 [INFO]: 400 Login attempt for username: testuser_1770790349239
+2026-02-11 11:42:29 [INFO]: 400 Login attempt for username: testuser_1770790349391
+2026-02-11 11:42:29 [INFO]: Login successful for username: testuser_1770790349239
+2026-02-11 11:42:29 [INFO]: Login successful for username: testuser_1770790349391
+2026-02-11 11:42:29 [INFO]: Account deleted for username: testuser_1770790349239_updated
+2026-02-11 11:42:29 [INFO]:  200 Product 698c1dcd0d7d52128a8d687e added to cart by user testuser_1770790349391
+2026-02-11 11:42:29 [INFO]: 200 User logged out
+2026-02-11 11:42:29 [INFO]: Cart item 698c1dcd0d7d52128a8d687f removed by user testuser_1770790349391
+2026-02-11 12:40:56 [INFO]: Signup attempt for username: testuser_1770793856337
+2026-02-11 12:40:56 [INFO]: Signup attempt for username: testuser_1770793856425
+2026-02-11 12:40:56 [INFO]: 200 Signup successful for username: testuser_1770793856337
+2026-02-11 12:40:56 [INFO]: 200 Signup successful for username: testuser_1770793856425
+2026-02-11 12:40:56 [INFO]: 400 Login attempt for username: testuser_1770793856425
+2026-02-11 12:40:56 [INFO]: 400 Login attempt for username: testuser_1770793856337
+2026-02-11 12:40:56 [INFO]: Login successful for username: testuser_1770793856425
+2026-02-11 12:40:56 [INFO]: Login successful for username: testuser_1770793856337
+2026-02-11 12:40:56 [INFO]: Account deleted for username: testuser_1770793856337_updated
+2026-02-11 12:40:56 [INFO]:  200 Product 698c2b80b228fdaf404742ed added to cart by user testuser_1770793856425
+2026-02-11 12:40:56 [INFO]: 200 User logged out
+2026-02-11 12:40:56 [INFO]: Cart item 698c2b80b228fdaf404742ee removed by user testuser_1770793856425
+2026-02-11 12:51:11 [INFO]: Signup attempt for username: testuser_1770794471252
+2026-02-11 12:51:11 [INFO]: Signup attempt for username: testuser_1770794471349
+2026-02-11 12:51:11 [INFO]: 200 Signup successful for username: testuser_1770794471252
+2026-02-11 12:51:11 [INFO]: 200 Signup successful for username: testuser_1770794471349
+2026-02-11 12:51:11 [INFO]: 400 Login attempt for username: testuser_1770794471252
+2026-02-11 12:51:11 [INFO]: 400 Login attempt for username: testuser_1770794471349
+2026-02-11 12:51:11 [INFO]: Login successful for username: testuser_1770794471252
+2026-02-11 12:51:11 [INFO]: Login successful for username: testuser_1770794471349
+2026-02-11 12:51:11 [INFO]: Account deleted for username: testuser_1770794471252_updated
+2026-02-11 12:51:11 [INFO]: 200 User logged out
+2026-02-11 12:51:11 [INFO]:  200 Product 698c2de77a2930f84c1fa2a3 added to cart by user testuser_1770794471349
+2026-02-11 12:51:11 [INFO]: Cart item 698c2de77a2930f84c1fa2a4 removed by user testuser_1770794471349
+2026-02-11 12:51:12 [INFO]:  200 Product added: Test Product
+2026-02-11 12:51:12 [WARN]: 400 Product add failed - missing fields
+2026-02-11 12:51:12 [WARN]: 400 Product add failed - missing fields
+2026-02-11 12:51:12 [WARN]: 400 Product add failed - missing fields
+2026-02-11 14:24:21 [INFO]: Signup attempt for username: testuser_1770800061698
+2026-02-11 14:24:21 [INFO]: Signup attempt for username: testuser_1770800061822
+2026-02-11 14:24:22 [INFO]: 200 Signup successful for username: testuser_1770800061698
+2026-02-11 14:24:22 [INFO]: 200 Signup successful for username: testuser_1770800061822
+2026-02-11 14:24:22 [INFO]: 400 Login attempt for username: testuser_1770800061698
+2026-02-11 14:24:22 [INFO]: 400 Login attempt for username: testuser_1770800061822
+2026-02-11 14:24:22 [INFO]: Login successful for username: testuser_1770800061698
+2026-02-11 14:24:22 [INFO]: Login successful for username: testuser_1770800061822
+2026-02-11 14:24:22 [INFO]: Account deleted for username: testuser_1770800061698_updated
+2026-02-11 14:24:22 [INFO]:  200 Product 698c43bef6534dbd432bcc07 added to cart by user testuser_1770800061822
+2026-02-11 14:24:22 [INFO]: 200 User logged out
+2026-02-11 14:24:22 [INFO]: Cart item 698c43bef6534dbd432bcc08 removed by user testuser_1770800061822
+2026-02-11 14:35:02 [INFO]: Signup attempt for username: testuser_1770800702525
+2026-02-11 14:35:02 [INFO]: 400 Login attempt for username: testuser_1770800702525
+2026-02-11 14:35:02 [INFO]: 200 User logged out
+2026-02-11 14:35:02 [INFO]: Signup attempt for username: testuser_1770800702912
+2026-02-11 14:35:03 [INFO]: 400 Login attempt for username: testuser_1770800702912
+2026-02-11 14:35:03 [INFO]:  200 Product added: Test Product
+2026-02-11 14:35:03 [WARN]: 400 Product add failed - missing fields
+2026-02-11 14:35:03 [WARN]: 400 Product add failed - missing fields
+2026-02-11 14:35:03 [WARN]: 400 Product add failed - missing fields
+2026-02-11 15:26:48 [INFO]: Signup attempt for username: testuser_1770803808347
+2026-02-11 15:26:48 [INFO]: 200 Signup successful for username: testuser_1770803808347
+2026-02-11 15:26:48 [INFO]: 400 Login attempt for username: testuser_1770803808347
+2026-02-11 15:26:48 [INFO]: Login successful for username: testuser_1770803808347
+2026-02-11 15:26:48 [INFO]: Signup attempt for username: testuser_1770803808700
+2026-02-11 15:26:48 [WARN]: 404 Delete failed - user not found: testuser_1770803808347_updated
+2026-02-11 15:26:48 [INFO]: 200 User logged out
+2026-02-11 15:26:48 [INFO]: 200 Signup successful for username: testuser_1770803808700
+2026-02-11 15:26:48 [INFO]: 400 Login attempt for username: testuser_1770803808700
+2026-02-11 15:26:49 [INFO]: Login successful for username: testuser_1770803808700
+2026-02-11 15:26:49 [INFO]:  200 Product added: Test Product
+2026-02-11 15:26:49 [WARN]: 400 Product add failed - missing fields
+2026-02-11 15:26:49 [WARN]: 400 Product add failed - missing fields
+2026-02-11 15:26:49 [WARN]: 400 Product add failed - missing fields
+2026-02-11 15:27:21 [INFO]: Signup attempt for username: testuser_1770803841723
+2026-02-11 15:27:21 [INFO]: 200 Signup successful for username: testuser_1770803841723
+2026-02-11 15:27:22 [INFO]: 400 Login attempt for username: testuser_1770803841723
+2026-02-11 15:27:22 [INFO]: Login successful for username: testuser_1770803841723
+2026-02-11 15:27:22 [INFO]: Signup attempt for username: testuser_1770803842088
+2026-02-11 15:27:22 [WARN]: 404 Delete failed - user not found: testuser_1770803841723_updated
+2026-02-11 15:27:22 [INFO]: 200 User logged out
+2026-02-11 15:27:22 [INFO]: 200 Signup successful for username: testuser_1770803842088
+2026-02-11 15:27:22 [INFO]: 400 Login attempt for username: testuser_1770803842088
+2026-02-11 15:27:22 [INFO]: Login successful for username: testuser_1770803842088
+2026-02-11 15:27:22 [INFO]:  200 Product added: Test Product
+2026-02-11 15:27:22 [WARN]: 400 Product add failed - missing fields
+2026-02-11 15:27:22 [WARN]: 400 Product add failed - missing fields
+2026-02-11 15:27:22 [WARN]: 400 Product add failed - missing fields
+2026-02-11 15:58:26 [INFO]: Signup attempt for username: testuser_1770805706742
+2026-02-11 15:58:26 [INFO]: Signup attempt for username: testuser_1770805706750
+2026-02-11 15:58:27 [INFO]: 200 Signup successful for username: testuser_1770805706742
+2026-02-11 15:58:27 [INFO]: 200 Signup successful for username: testuser_1770805706750
+2026-02-11 15:58:27 [INFO]: 400 Login attempt for username: testuser_1770805706750
+2026-02-11 15:58:27 [INFO]: 400 Login attempt for username: testuser_1770805706742
+2026-02-11 15:58:27 [INFO]: Login successful for username: testuser_1770805706742
+2026-02-11 15:58:27 [INFO]: Login successful for username: testuser_1770805706750
+2026-02-11 15:58:27 [WARN]: 404 Delete failed - user not found: testuser_1770805706742_updated
+2026-02-11 15:58:27 [INFO]: 200 User logged out
+2026-02-11 15:58:27 [INFO]:  200 Product added: Test Product
+2026-02-11 15:58:27 [WARN]: 400 Product add failed - missing fields
+2026-02-11 15:58:27 [WARN]: 400 Product add failed - missing fields
+2026-02-11 15:58:27 [WARN]: 400 Product add failed - missing fields
+2026-02-11 16:21:43 [INFO]: Signup attempt for username: testuser_1770807103419
+2026-02-11 16:21:43 [INFO]: Signup attempt for username: testuser_1770807103430
+2026-02-11 16:21:43 [INFO]: 200 Signup successful for username: testuser_1770807103419
+2026-02-11 16:21:43 [INFO]: 200 Signup successful for username: testuser_1770807103430
+2026-02-11 16:21:43 [INFO]: 400 Login attempt for username: testuser_1770807103419
+2026-02-11 16:21:43 [INFO]: 400 Login attempt for username: testuser_1770807103430
+2026-02-11 16:21:43 [INFO]: Login successful for username: testuser_1770807103419
+2026-02-11 16:21:43 [INFO]: Login successful for username: testuser_1770807103430
+2026-02-11 16:21:43 [INFO]: Account deleted for username: testuser_1770807103419_updated
+2026-02-11 16:21:43 [INFO]: 200 User logged out
+2026-02-11 16:21:43 [INFO]:  200 Product added: Test Product
+2026-02-11 16:21:43 [WARN]: 400 Product add failed - missing fields
+2026-02-11 16:21:43 [WARN]: 400 Product add failed - missing fields
+2026-02-11 16:21:43 [WARN]: 400 Product add failed - missing fields
+2026-02-11 16:23:28 [INFO]: Signup attempt for username: testuser_1770807208015
+2026-02-11 16:23:28 [INFO]: Signup attempt for username: testuser_1770807208048
+2026-02-11 16:23:28 [INFO]: 200 Signup successful for username: testuser_1770807208015
+2026-02-11 16:23:28 [INFO]: 400 Login attempt for username: testuser_1770807208015
+2026-02-11 16:23:28 [INFO]: 200 Signup successful for username: testuser_1770807208048
+2026-02-11 16:23:28 [INFO]: 400 Login attempt for username: testuser_1770807208048
+2026-02-11 16:23:28 [INFO]: Login successful for username: testuser_1770807208015
+2026-02-11 16:23:28 [INFO]: Login successful for username: testuser_1770807208048
+2026-02-11 16:23:28 [INFO]:  200 Product added: Test Product
+2026-02-11 16:23:28 [INFO]: Account deleted for username: testuser_1770807208048_updated
+2026-02-11 16:23:28 [INFO]: 200 User logged out
+2026-02-11 16:23:28 [WARN]: 400 Product add failed - missing fields
+2026-02-11 16:23:28 [WARN]: 400 Product add failed - missing fields
+2026-02-11 16:23:28 [WARN]: 400 Product add failed - missing fields
+2026-02-11 16:33:27 [INFO]: Signup attempt for username: testuser_1770807807242
+2026-02-11 16:33:27 [INFO]: Signup attempt for username: testuser_1770807807256
+2026-02-11 16:33:27 [INFO]: 200 Signup successful for username: testuser_1770807807242
+2026-02-11 16:33:27 [INFO]: 200 Signup successful for username: testuser_1770807807256
+2026-02-11 16:33:27 [INFO]: 400 Login attempt for username: testuser_1770807807242
+2026-02-11 16:33:27 [INFO]: 400 Login attempt for username: testuser_1770807807256
+2026-02-11 16:33:27 [INFO]: Login successful for username: testuser_1770807807242
+2026-02-11 16:33:27 [INFO]: Login successful for username: testuser_1770807807256
+2026-02-11 16:33:27 [INFO]: Account deleted for username: testuser_1770807807242_updated
+2026-02-11 16:33:27 [INFO]:  200 Product 698c61ff9160184dc3b79e09 added to cart by user testuser_1770807807256
+2026-02-11 16:33:27 [INFO]: 200 User logged out
+2026-02-11 16:33:27 [INFO]: Checkout SUCCESS for user testuser_1770807807256, amount: 100
+2026-02-11 16:33:27 [INFO]:  200 Product added: Test Product
+2026-02-11 16:33:27 [WARN]: 400 Product add failed - missing fields
+2026-02-11 16:33:27 [WARN]: 400 Product add failed - missing fields
+2026-02-11 16:33:27 [WARN]: 400 Product add failed - missing fields
+2026-02-11 17:45:17 [INFO]: Signup attempt for username: testuser_1770812117218
+2026-02-11 17:45:17 [INFO]: Signup attempt for username: testuser_1770812117226
+2026-02-11 17:45:17 [INFO]: 200 Signup successful for username: testuser_1770812117218
+2026-02-11 17:45:17 [INFO]: 200 Signup successful for username: testuser_1770812117226
+2026-02-11 17:45:17 [INFO]: 400 Login attempt for username: testuser_1770812117218
+2026-02-11 17:45:17 [INFO]: 400 Login attempt for username: testuser_1770812117226
+2026-02-11 17:45:17 [INFO]: Login successful for username: testuser_1770812117218
+2026-02-11 17:45:17 [INFO]: Login successful for username: testuser_1770812117226
+2026-02-11 17:45:17 [INFO]: Account deleted for username: testuser_1770812117218_updated
+2026-02-11 17:45:17 [INFO]:  200 Product 698c72d5a9829c470a3482f9 added to cart by user testuser_1770812117226
+2026-02-11 17:45:17 [INFO]: 200 User logged out
+2026-02-11 17:45:17 [INFO]: Checkout SUCCESS for user testuser_1770812117226, amount: 100
+2026-02-11 17:45:17 [INFO]:  200 Product added: Test Product
+2026-02-11 17:45:17 [WARN]: 400 Product add failed - missing fields
+2026-02-11 17:45:17 [WARN]: 400 Product add failed - missing fields
+2026-02-11 17:45:17 [WARN]: 400 Product add failed - missing fields
+2026-02-11 17:58:57 [INFO]: Signup attempt for username: testuser_1770812937943
+2026-02-11 17:58:57 [INFO]: Signup attempt for username: testuser_1770812937964
+2026-02-11 17:58:58 [INFO]: 200 Signup successful for username: testuser_1770812937943
+2026-02-11 17:58:58 [INFO]: 200 Signup successful for username: testuser_1770812937964
+2026-02-11 17:58:58 [INFO]: 400 Login attempt for username: testuser_1770812937943
+2026-02-11 17:58:58 [INFO]: 400 Login attempt for username: testuser_1770812937964
+2026-02-11 17:58:58 [INFO]: Login successful for username: testuser_1770812937943
+2026-02-11 17:58:58 [INFO]: Login successful for username: testuser_1770812937964
+2026-02-11 17:58:58 [INFO]: Account deleted for username: testuser_1770812937943_updated
+2026-02-11 17:58:58 [INFO]:  200 Product added: Test Product
+2026-02-11 17:58:58 [INFO]: 200 User logged out
+2026-02-11 17:58:58 [INFO]:  200 Product 698c760ac8f94426666af4fd added to cart by user testuser_1770812937964
+2026-02-11 17:58:58 [WARN]: 400 Product add failed - missing fields
+2026-02-11 17:58:58 [WARN]: 400 Product add failed - missing fields
+2026-02-11 17:58:58 [WARN]: 400 Product add failed - missing fields
+2026-02-11 17:58:58 [INFO]: Checkout SUCCESS for user testuser_1770812937964, amount: 100
+2026-02-11 18:22:32 [INFO]: Signup attempt for username: testuser_1770814352133
+2026-02-11 18:22:32 [INFO]: 200 Signup successful for username: testuser_1770814352133
+2026-02-11 18:22:32 [INFO]: 400 Login attempt for username: testuser_1770814352133
+2026-02-11 18:22:32 [WARN]:  404 User not found: testuser_1770814352133
+2026-02-11 18:22:32 [INFO]: Signup attempt for username: testuser_1770814352151
+2026-02-11 18:22:32 [INFO]: 200 Signup successful for username: testuser_1770814352151
+2026-02-11 18:22:32 [INFO]: 400 Login attempt for username: testuser_1770814352151
+2026-02-11 18:22:32 [WARN]: 404 Delete failed - user not found: testuser_1770814352133
+2026-02-11 18:22:32 [INFO]: 200 User logged out
+2026-02-11 18:22:32 [INFO]: Login successful for username: testuser_1770814352151
+2026-02-11 18:22:32 [INFO]:  200 Product added: Test Product
+2026-02-11 18:22:32 [WARN]: 400 Product add failed - missing fields
+2026-02-11 18:22:32 [WARN]: 400 Product add failed - missing fields
+2026-02-11 18:22:32 [WARN]: 400 Product add failed - missing fields
+2026-02-11 18:29:44 [INFO]: Signup attempt for username: testuser_1770814784925
+2026-02-11 18:29:44 [INFO]: Signup attempt for username: testuser_1770814784959
+2026-02-11 18:29:45 [INFO]: 200 Signup successful for username: testuser_1770814784925
+2026-02-11 18:29:45 [INFO]: 400 Login attempt for username: testuser_1770814784925
+2026-02-11 18:29:45 [INFO]: 200 Signup successful for username: testuser_1770814784959
+2026-02-11 18:29:45 [INFO]: 400 Login attempt for username: testuser_1770814784959
+2026-02-11 18:29:45 [INFO]: Login successful for username: testuser_1770814784925
+2026-02-11 18:29:45 [INFO]: Account deleted for username: testuser_1770814784925_updated
+2026-02-11 18:29:45 [INFO]: 200 User logged out
+2026-02-11 18:29:45 [INFO]: Login successful for username: testuser_1770814784959
+2026-02-11 18:29:45 [INFO]:  200 Product added: Test Product
+2026-02-11 18:29:45 [INFO]:  200 Product 698c7d4185f47832589389c9 added to cart by user testuser_1770814784959
+2026-02-11 18:29:45 [WARN]: 400 Product add failed - missing fields
+2026-02-11 18:29:45 [WARN]: 400 Product add failed - missing fields
+2026-02-11 18:29:45 [WARN]: 400 Product add failed - missing fields
+2026-02-11 18:29:45 [INFO]: Checkout SUCCESS for user testuser_1770814784959, amount: 100
+2026-02-11 18:33:50 [INFO]: Signup attempt for username: testuser_1770815030672
+2026-02-11 18:33:50 [INFO]: 200 Signup successful for username: testuser_1770815030672
+2026-02-11 18:33:50 [INFO]: 400 Login attempt for username: testuser_1770815030672
+2026-02-11 18:33:50 [WARN]:  404 User not found: testuser_1770815030672
+2026-02-11 18:33:50 [WARN]: 404 Delete failed - user not found: testuser_1770815030672
+2026-02-11 18:33:50 [INFO]: 200 User logged out
+2026-02-11 18:33:50 [INFO]: Signup attempt for username: testuser_1770815030807
+2026-02-11 18:33:50 [INFO]: 200 Signup successful for username: testuser_1770815030807
+2026-02-11 18:33:50 [INFO]: 400 Login attempt for username: testuser_1770815030807
+2026-02-11 18:33:50 [INFO]: Login successful for username: testuser_1770815030807
+2026-02-11 18:33:51 [INFO]:  200 Product added: Test Product
+2026-02-11 18:33:51 [WARN]: 400 Product add failed - missing fields
+2026-02-11 18:33:51 [WARN]: 400 Product add failed - missing fields
+2026-02-11 18:33:51 [WARN]: 400 Product add failed - missing fields
+2026-02-11 18:43:18 [INFO]: Signup attempt for username: testuser_1770815598150
+2026-02-11 18:43:18 [INFO]: Signup attempt for username: testuser_1770815598155
+2026-02-11 18:43:18 [INFO]: 200 Signup successful for username: testuser_1770815598150
+2026-02-11 18:43:18 [INFO]: 200 Signup successful for username: testuser_1770815598155
+2026-02-11 18:43:18 [INFO]: 400 Login attempt for username: testuser_1770815598155
+2026-02-11 18:43:18 [INFO]: 400 Login attempt for username: testuser_1770815598150
+2026-02-11 18:43:18 [WARN]:  404 User not found: testuser_1770815598150
+2026-02-11 18:43:18 [WARN]: 404 Delete failed - user not found: testuser_1770815598150
+2026-02-11 18:43:18 [INFO]: 200 User logged out
+2026-02-11 18:43:18 [INFO]: Login successful for username: testuser_1770815598155
+2026-02-11 18:43:18 [INFO]:  200 Product added: Test Product
+2026-02-11 18:43:18 [WARN]: 400 Product add failed - missing fields
+2026-02-11 18:43:18 [WARN]: 400 Product add failed - missing fields
+2026-02-11 18:43:18 [WARN]: 400 Product add failed - missing fields
+2026-02-12 10:18:15 [INFO]: Signup attempt for username: testuser_1770871695137
+2026-02-12 10:18:15 [INFO]: 200 Signup successful for username: testuser_1770871695137
+2026-02-12 10:18:15 [INFO]: 400 Login attempt for username: testuser_1770871695137
+2026-02-12 10:18:15 [INFO]: Login successful for username: testuser_1770871695137
+2026-02-12 10:18:15 [INFO]: Account deleted for username: testuser_1770871695137_updated
+2026-02-12 10:18:15 [INFO]: Signup attempt for username: testuser_1770871695531
+2026-02-12 10:18:15 [INFO]: 200 User logged out
+2026-02-12 10:18:15 [INFO]: 200 Signup successful for username: testuser_1770871695531
+2026-02-12 10:18:15 [INFO]: 400 Login attempt for username: testuser_1770871695531
+2026-02-12 10:18:15 [INFO]: Login successful for username: testuser_1770871695531
+2026-02-12 10:18:16 [INFO]:  200 Product added: Test Product
+2026-02-12 10:18:16 [WARN]: 400 Product add failed - missing fields
+2026-02-12 10:18:16 [WARN]: 400 Product add failed - missing fields
+2026-02-12 10:18:16 [WARN]: 400 Product add failed - missing fields
+2026-02-12 10:48:18 [INFO]: Signup attempt for username: testuser_1770873498259
+2026-02-12 10:48:18 [INFO]: 200 Signup successful for username: testuser_1770873498259
+2026-02-12 10:48:18 [INFO]: 400 Login attempt for username: testuser_1770873498259
+2026-02-12 10:48:18 [INFO]: Login successful for username: testuser_1770873498259
+2026-02-12 10:48:18 [INFO]: Account deleted for username: testuser_1770873498259_updated
+2026-02-12 10:48:18 [INFO]: 200 User logged out
+2026-02-12 10:48:18 [INFO]: Signup attempt for username: testuser_1770873498441
+2026-02-12 10:48:18 [INFO]: 200 Signup successful for username: testuser_1770873498441
+2026-02-12 10:48:18 [INFO]: 400 Login attempt for username: testuser_1770873498441
+2026-02-12 10:48:18 [INFO]:  200 Product added: Test Product
+2026-02-12 10:48:18 [WARN]: 400 Product add failed - missing fields
+2026-02-12 10:48:18 [INFO]: Login successful for username: testuser_1770873498441
+2026-02-12 10:48:18 [WARN]: 400 Product add failed - missing fields
+2026-02-12 10:48:18 [WARN]: 400 Product add failed - missing fields
+2026-02-12 10:48:18 [INFO]: 200 Product a0ec599d74e2180000000000 added to cart by user testuser_1770873498441
+2026-02-12 11:06:04 [INFO]: Signup attempt for username: testuser_1770874564946
+2026-02-12 11:06:05 [INFO]: 200 Signup successful for username: testuser_1770874564946
+2026-02-12 11:06:05 [INFO]: 400 Login attempt for username: testuser_1770874564946
+2026-02-12 11:06:05 [INFO]: Login successful for username: testuser_1770874564946
+2026-02-12 11:06:05 [INFO]: Account deleted for username: testuser_1770874564946_updated
+2026-02-12 11:06:05 [INFO]: 200 User logged out
+2026-02-12 11:06:05 [INFO]: Signup attempt for username: testuser_1770874565233
+2026-02-12 11:06:05 [INFO]:  200 Product added: Test Product
+2026-02-12 11:06:05 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:06:05 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:06:05 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:06:05 [INFO]: 200 Signup successful for username: testuser_1770874565233
+2026-02-12 11:06:05 [INFO]: 400 Login attempt for username: testuser_1770874565233
+2026-02-12 11:06:05 [INFO]: Login successful for username: testuser_1770874565233
+2026-02-12 11:06:05 [INFO]: 200 Product 7fca4db3d514800000000000 added to cart by user testuser_1770874565233
+2026-02-12 11:10:43 [INFO]: Signup attempt for username: testuser_1770874843567
+2026-02-12 11:10:43 [INFO]: 200 Signup successful for username: testuser_1770874843567
+2026-02-12 11:10:43 [INFO]: 400 Login attempt for username: testuser_1770874843567
+2026-02-12 11:10:44 [INFO]: Login successful for username: testuser_1770874843567
+2026-02-12 11:10:44 [INFO]: Account deleted for username: testuser_1770874843567_updated
+2026-02-12 11:10:44 [INFO]: 200 User logged out
+2026-02-12 11:10:44 [INFO]: Signup attempt for username: testuser_1770874844299
+2026-02-12 11:10:44 [INFO]:  200 Product added: Test Product
+2026-02-12 11:10:44 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:10:44 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:10:44 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:10:44 [INFO]: 200 Signup successful for username: testuser_1770874844299
+2026-02-12 11:10:44 [INFO]: 400 Login attempt for username: testuser_1770874844299
+2026-02-12 11:10:44 [INFO]: Login successful for username: testuser_1770874844299
+2026-02-12 11:10:44 [INFO]: 200 Product 04391e6c6452d00000000000 added to cart by user testuser_1770874844299
+2026-02-12 11:17:28 [INFO]: Signup attempt for username: testuser_1770875248144
+2026-02-12 11:17:28 [INFO]: 200 Signup successful for username: testuser_1770875248144
+2026-02-12 11:17:28 [INFO]: 400 Login attempt for username: testuser_1770875248144
+2026-02-12 11:17:28 [INFO]: Login successful for username: testuser_1770875248144
+2026-02-12 11:17:28 [INFO]: Account deleted for username: testuser_1770875248144_updated
+2026-02-12 11:17:28 [INFO]: 200 User logged out
+2026-02-12 11:17:28 [INFO]: Signup attempt for username: testuser_1770875248498
+2026-02-12 11:17:28 [INFO]: 200 Signup successful for username: testuser_1770875248498
+2026-02-12 11:17:28 [INFO]: 400 Login attempt for username: testuser_1770875248498
+2026-02-12 11:17:28 [INFO]:  200 Product added: Test Product
+2026-02-12 11:17:28 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:17:28 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:17:28 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:17:28 [INFO]: Login successful for username: testuser_1770875248498
+2026-02-12 11:17:28 [INFO]: 200 Product acea947b84af700000000000 added to cart by user testuser_1770875248498
+2026-02-12 11:17:47 [INFO]: Signup attempt for username: testuser_1770875267233
+2026-02-12 11:17:47 [INFO]: 200 Signup successful for username: testuser_1770875267233
+2026-02-12 11:17:47 [INFO]: 400 Login attempt for username: testuser_1770875267233
+2026-02-12 11:17:47 [INFO]: Login successful for username: testuser_1770875267233
+2026-02-12 11:17:47 [INFO]: 200 Product 355ee1898390600000000000 added to cart by user testuser_1770875267233
+2026-02-12 11:17:47 [INFO]:  200 Product added: Test Product
+2026-02-12 11:17:47 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:17:47 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:17:48 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:17:48 [INFO]: Signup attempt for username: testuser_1770875268269
+2026-02-12 11:17:48 [INFO]: 200 Signup successful for username: testuser_1770875268269
+2026-02-12 11:17:48 [INFO]: 400 Login attempt for username: testuser_1770875268269
+2026-02-12 11:17:48 [INFO]: Login successful for username: testuser_1770875268269
+2026-02-12 11:17:48 [INFO]: Account deleted for username: testuser_1770875268269_updated
+2026-02-12 11:17:48 [INFO]: 200 User logged out
+2026-02-12 11:28:11 [INFO]: Signup attempt for username: testuser_1770875891110
+2026-02-12 11:28:11 [INFO]: 200 Signup successful for username: testuser_1770875891110
+2026-02-12 11:28:11 [INFO]: 400 Login attempt for username: testuser_1770875891110
+2026-02-12 11:28:11 [INFO]: Login successful for username: testuser_1770875891110
+2026-02-12 11:28:11 [INFO]: Account deleted for username: testuser_1770875891110_updated
+2026-02-12 11:28:11 [INFO]: 200 User logged out
+2026-02-12 11:28:11 [INFO]: Signup attempt for username: testuser_1770875891411
+2026-02-12 11:28:11 [INFO]:  200 Product added: Test Product
+2026-02-12 11:28:11 [INFO]: 200 Signup successful for username: testuser_1770875891411
+2026-02-12 11:28:11 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:28:11 [INFO]: 400 Login attempt for username: testuser_1770875891411
+2026-02-12 11:28:11 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:28:11 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:28:11 [INFO]: Login successful for username: testuser_1770875891411
+2026-02-12 11:36:06 [INFO]: Signup attempt for username: testuser_1770876366412
+2026-02-12 11:36:06 [INFO]: 200 Signup successful for username: testuser_1770876366412
+2026-02-12 11:36:06 [INFO]: 400 Login attempt for username: testuser_1770876366412
+2026-02-12 11:36:06 [INFO]: Login successful for username: testuser_1770876366412
+2026-02-12 11:36:06 [INFO]: Account deleted for username: testuser_1770876366412_updated
+2026-02-12 11:36:06 [INFO]: 200 User logged out
+2026-02-12 11:36:06 [INFO]: Signup attempt for username: testuser_1770876366729
+2026-02-12 11:36:06 [INFO]:  200 Product added: Test Product
+2026-02-12 11:36:06 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:36:06 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:36:06 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:36:06 [INFO]: 200 Signup successful for username: testuser_1770876366729
+2026-02-12 11:36:06 [INFO]: 400 Login attempt for username: testuser_1770876366729
+2026-02-12 11:36:06 [INFO]: Login successful for username: testuser_1770876366729
+2026-02-12 11:39:15 [INFO]: Signup attempt for username: testuser_1770876555461
+2026-02-12 11:39:15 [INFO]: 200 Signup successful for username: testuser_1770876555461
+2026-02-12 11:39:15 [INFO]: 400 Login attempt for username: testuser_1770876555461
+2026-02-12 11:39:15 [INFO]: Login successful for username: testuser_1770876555461
+2026-02-12 11:39:15 [INFO]: Account deleted for username: testuser_1770876555461_updated
+2026-02-12 11:39:15 [INFO]: 200 User logged out
+2026-02-12 11:39:15 [INFO]: Signup attempt for username: testuser_1770876555791
+2026-02-12 11:39:15 [INFO]:  200 Product added: Test Product
+2026-02-12 11:39:15 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:39:15 [INFO]: 200 Signup successful for username: testuser_1770876555791
+2026-02-12 11:39:15 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:39:15 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:39:15 [INFO]: 400 Login attempt for username: testuser_1770876555791
+2026-02-12 11:39:15 [INFO]: Login successful for username: testuser_1770876555791
+2026-02-12 11:40:30 [INFO]: Signup attempt for username: testuser_1770876630715
+2026-02-12 11:40:30 [INFO]: 200 Signup successful for username: testuser_1770876630715
+2026-02-12 11:40:30 [INFO]: 400 Login attempt for username: testuser_1770876630715
+2026-02-12 11:40:30 [INFO]: Login successful for username: testuser_1770876630715
+2026-02-12 11:40:30 [INFO]: Account deleted for username: testuser_1770876630715_updated
+2026-02-12 11:40:30 [INFO]: Signup attempt for username: testuser_1770876630886
+2026-02-12 11:40:30 [INFO]: 200 User logged out
+2026-02-12 11:40:31 [INFO]: 200 Signup successful for username: testuser_1770876630886
+2026-02-12 11:40:31 [INFO]: 400 Login attempt for username: testuser_1770876630886
+2026-02-12 11:40:31 [INFO]: Login successful for username: testuser_1770876630886
+2026-02-12 11:40:31 [INFO]: Product 92f453a9f748400000000000 added to cart
+2026-02-12 11:40:31 [INFO]:  200 Product added: Test Product
+2026-02-12 11:40:31 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:40:31 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:40:31 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:42:35 [INFO]: Signup attempt for username: testuser_1770876755120
+2026-02-12 11:42:35 [INFO]: 200 Signup successful for username: testuser_1770876755120
+2026-02-12 11:42:35 [INFO]: 400 Login attempt for username: testuser_1770876755120
+2026-02-12 11:42:35 [INFO]: Signup attempt for username: testuser_1770876755270
+2026-02-12 11:42:35 [INFO]: Login successful for username: testuser_1770876755120
+2026-02-12 11:42:35 [INFO]: Account deleted for username: testuser_1770876755120_updated
+2026-02-12 11:42:35 [INFO]: 200 User logged out
+2026-02-12 11:42:35 [INFO]: 200 Signup successful for username: testuser_1770876755270
+2026-02-12 11:42:35 [INFO]: 400 Login attempt for username: testuser_1770876755270
+2026-02-12 11:42:35 [INFO]: Login successful for username: testuser_1770876755270
+2026-02-12 11:42:35 [INFO]: Product cdaf8ff58cda780000000000 added to cart
+2026-02-12 11:42:35 [INFO]:  200 Product added: Test Product
+2026-02-12 11:42:35 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:42:35 [WARN]: 400 Product add failed - missing fields
+2026-02-12 11:42:35 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:05:50 [INFO]: Signup attempt for username: testuser_1770878150635
+2026-02-12 12:05:50 [INFO]: 200 Signup successful for username: testuser_1770878150635
+2026-02-12 12:05:50 [INFO]: 400 Login attempt for username: testuser_1770878150635
+2026-02-12 12:05:50 [INFO]: Login successful for username: testuser_1770878150635
+2026-02-12 12:05:50 [INFO]: Account deleted for username: testuser_1770878150635_updated
+2026-02-12 12:05:50 [INFO]: 200 User logged out
+2026-02-12 12:05:50 [INFO]: Signup attempt for username: testuser_1770878150943
+2026-02-12 12:05:51 [INFO]: 200 Signup successful for username: testuser_1770878150943
+2026-02-12 12:05:51 [INFO]: 400 Login attempt for username: testuser_1770878150943
+2026-02-12 12:05:51 [INFO]:  200 Product added: Test Product
+2026-02-12 12:05:51 [INFO]: Login successful for username: testuser_1770878150943
+2026-02-12 12:05:51 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:05:51 [INFO]: Product f059f95084a5780000000000 added to cart by testuser_1770878150943
+2026-02-12 12:05:51 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:05:51 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:06:07 [INFO]: Signup attempt for username: testuser_1770878167870
+2026-02-12 12:06:07 [INFO]: 200 Signup successful for username: testuser_1770878167870
+2026-02-12 12:06:07 [INFO]: 400 Login attempt for username: testuser_1770878167870
+2026-02-12 12:06:08 [INFO]: Signup attempt for username: testuser_1770878168034
+2026-02-12 12:06:08 [INFO]: Login successful for username: testuser_1770878167870
+2026-02-12 12:06:08 [INFO]: Account deleted for username: testuser_1770878167870_updated
+2026-02-12 12:06:08 [INFO]: 200 User logged out
+2026-02-12 12:06:08 [INFO]: 200 Signup successful for username: testuser_1770878168034
+2026-02-12 12:06:08 [INFO]: 400 Login attempt for username: testuser_1770878168034
+2026-02-12 12:06:08 [INFO]: Login successful for username: testuser_1770878168034
+2026-02-12 12:06:08 [INFO]:  200 Product added: Test Product
+2026-02-12 12:06:08 [INFO]: Product e971e2e715d2d00000000000 added to cart
+2026-02-12 12:06:08 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:06:08 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:06:08 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:09:36 [INFO]:  200 Product added: Test Product
+2026-02-12 12:09:36 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:09:36 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:09:36 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:09:36 [INFO]: Signup attempt for username: testuser_1770878376705
+2026-02-12 12:09:36 [INFO]: 200 Signup successful for username: testuser_1770878376705
+2026-02-12 12:09:36 [INFO]: 400 Login attempt for username: testuser_1770878376705
+2026-02-12 12:09:36 [INFO]: Login successful for username: testuser_1770878376705
+2026-02-12 12:09:36 [INFO]: Product b4d16e63cd2d100000000000 added to cart
+2026-02-12 12:09:37 [INFO]: Signup attempt for username: testuser_1770878377021
+2026-02-12 12:09:37 [INFO]: 200 Signup successful for username: testuser_1770878377021
+2026-02-12 12:09:37 [INFO]: 400 Login attempt for username: testuser_1770878377021
+2026-02-12 12:09:37 [INFO]: Login successful for username: testuser_1770878377021
+2026-02-12 12:09:37 [INFO]: Account deleted for username: testuser_1770878377021_updated
+2026-02-12 12:09:37 [INFO]: 200 User logged out
+2026-02-12 12:10:12 [INFO]: Signup attempt for username: testuser_1770878412695
+2026-02-12 12:10:12 [INFO]: 200 Signup successful for username: testuser_1770878412695
+2026-02-12 12:10:12 [INFO]: 400 Login attempt for username: testuser_1770878412695
+2026-02-12 12:10:12 [INFO]: Login successful for username: testuser_1770878412695
+2026-02-12 12:10:12 [INFO]: Product 19c43a6f7621b80000000000 added to cart
+2026-02-12 12:10:13 [INFO]:  200 Product added: Test Product
+2026-02-12 12:10:13 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:10:13 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:10:13 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:10:13 [INFO]: Signup attempt for username: testuser_1770878413459
+2026-02-12 12:10:13 [INFO]: 200 Signup successful for username: testuser_1770878413459
+2026-02-12 12:10:13 [INFO]: 400 Login attempt for username: testuser_1770878413459
+2026-02-12 12:10:13 [INFO]: Login successful for username: testuser_1770878413459
+2026-02-12 12:10:13 [INFO]: Account deleted for username: testuser_1770878413459_updated
+2026-02-12 12:10:13 [INFO]: 200 User logged out
+2026-02-12 12:10:42 [INFO]: Signup attempt for username: testuser_1770878442284
+2026-02-12 12:10:42 [INFO]: 200 Signup successful for username: testuser_1770878442284
+2026-02-12 12:10:42 [INFO]: 400 Login attempt for username: testuser_1770878442284
+2026-02-12 12:10:42 [INFO]: Login successful for username: testuser_1770878442284
+2026-02-12 12:10:42 [INFO]: Product 8c6f60c6e90f800000000000 added to cart
+2026-02-12 12:10:42 [INFO]:  200 Product added: Test Product
+2026-02-12 12:10:42 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:10:42 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:10:42 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:10:43 [INFO]: Signup attempt for username: testuser_1770878443196
+2026-02-12 12:10:43 [INFO]: 200 Signup successful for username: testuser_1770878443196
+2026-02-12 12:10:43 [INFO]: 400 Login attempt for username: testuser_1770878443196
+2026-02-12 12:10:43 [INFO]: Login successful for username: testuser_1770878443196
+2026-02-12 12:10:43 [INFO]: Account deleted for username: testuser_1770878443196_updated
+2026-02-12 12:10:43 [INFO]: 200 User logged out
+2026-02-12 12:23:46 [INFO]: Signup attempt for username: testuser_1770879226112
+2026-02-12 12:23:46 [INFO]: 200 Signup successful for username: testuser_1770879226112
+2026-02-12 12:23:46 [INFO]: 400 Login attempt for username: testuser_1770879226112
+2026-02-12 12:23:46 [INFO]: Login successful for username: testuser_1770879226112
+2026-02-12 12:23:46 [INFO]: Account deleted for username: testuser_1770879226112_updated
+2026-02-12 12:23:46 [INFO]: 200 User logged out
+2026-02-12 12:23:46 [INFO]: Signup attempt for username: testuser_1770879226425
+2026-02-12 12:23:46 [INFO]: 200 Signup successful for username: testuser_1770879226425
+2026-02-12 12:23:46 [INFO]: 400 Login attempt for username: testuser_1770879226425
+2026-02-12 12:23:46 [INFO]: Login successful for username: testuser_1770879226425
+2026-02-12 12:23:46 [INFO]: Product 8c2505be2c28a80000000000 added to cart
+2026-02-12 12:23:46 [INFO]:  200 Product added: Test Product
+2026-02-12 12:23:46 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:23:46 [WARN]: 400 Product add failed - missing fields
+2026-02-12 12:23:46 [WARN]: 400 Product add failed - missing fields
+2026-02-12 14:59:04 [INFO]: Signup attempt for username: Sai12334
+2026-02-12 14:59:04 [INFO]: 200 Signup successful for username: Sai12334
+2026-02-12 14:59:47 [INFO]: 400 Login attempt for username: Sai12334
+2026-02-12 14:59:47 [INFO]: Login successful for username: Sai12334
+2026-02-12 15:05:37 [INFO]: Product 695c9fd05f403a30d1ef1ad1 added to cart
+2026-02-12 15:16:15 [INFO]: Product 695f3d6a8e7c3bfde4cb654b added to cart
+2026-02-12 15:17:56 [INFO]: Product 695f3d6a8e7c3bfde4cb654b added to cart
+2026-02-13 12:24:05 [INFO]: Signup attempt for username: testuser_1770965645943
+2026-02-13 12:24:06 [INFO]: 200 Signup successful for username: testuser_1770965645943
+2026-02-13 12:24:06 [INFO]: 400 Login attempt for username: testuser_1770965645943
+2026-02-13 12:24:06 [INFO]: Signup attempt for username: testuser_1770965646109
+2026-02-13 12:24:06 [INFO]: Login successful for username: testuser_1770965645943
+2026-02-13 12:24:06 [INFO]: Account deleted for username: testuser_1770965645943_updated
+2026-02-13 12:24:06 [INFO]: 200 User logged out
+2026-02-13 12:24:06 [INFO]: 200 Signup successful for username: testuser_1770965646109
+2026-02-13 12:24:06 [INFO]: 400 Login attempt for username: testuser_1770965646109
+2026-02-13 12:24:06 [INFO]: Login successful for username: testuser_1770965646109
+2026-02-13 12:24:06 [INFO]: Product 4d0bf377dcacd80000000000 added to cart
+2026-02-13 12:24:06 [INFO]:  200 Product added: Test Product
+2026-02-13 12:24:06 [WARN]: 400 Product add failed - missing fields
+2026-02-13 12:24:06 [WARN]: 400 Product add failed - missing fields
+2026-02-13 12:24:06 [WARN]: 400 Product add failed - missing fields
+2026-03-09 12:47:37 [INFO]: Signup attempt for username: Test
+2026-03-09 12:47:37 [INFO]: 200 Signup successful for username: Test
+2026-03-09 12:47:51 [INFO]: Signup attempt for username: Test
+2026-03-09 12:47:51 [WARN]: 400 User already exists: Test
+2026-03-09 12:58:56 [INFO]: 400 Login attempt for username: Test
+2026-03-09 12:58:56 [INFO]: Login successful for username: Test
+2026-03-09 14:17:13 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 14:17:13 [INFO]: Login successful for username: Tesst
+2026-03-09 14:46:09 [WARN]: 404 Delete failed - user not found: Test
+2026-03-09 14:47:48 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 14:47:48 [INFO]: Login successful for username: Tesst
+2026-03-09 15:00:39 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 15:00:39 [INFO]: Login successful for username: Tesst
+2026-03-09 15:02:02 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 15:02:02 [INFO]: Login successful for username: Tesst
+2026-03-09 15:09:25 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 15:09:25 [INFO]: Login successful for username: Tesst
+2026-03-09 15:18:20 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 15:18:20 [INFO]: Login successful for username: Tesst
+2026-03-09 15:18:30 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 15:18:30 [INFO]: Login successful for username: Tesst
+2026-03-09 15:26:26 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 15:26:26 [INFO]: Login successful for username: Tesst
+2026-03-09 15:47:16 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 15:47:16 [INFO]: Login successful for username: Tesst
+2026-03-09 15:47:26 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 15:47:26 [INFO]: Login successful for username: Tesst
+2026-03-09 15:47:55 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 15:47:55 [INFO]: Login successful for username: Tesst
+2026-03-09 15:51:52 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 15:51:52 [INFO]: 400 Login attempt for username: undefined
+2026-03-09 15:51:52 [INFO]: Login successful for username: Tesst
+2026-03-09 15:52:13 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 15:52:13 [INFO]: 400 Login attempt for username: undefined
+2026-03-09 15:52:13 [INFO]: Login successful for username: Tesst
+2026-03-09 15:55:15 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 15:55:15 [INFO]: Login successful for username: Tesst
+2026-03-09 15:55:51 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 15:55:51 [INFO]: Login successful for username: Tesst
+2026-03-09 15:55:55 [INFO]: Product 69ac308a6b95d755cf8498a5 added to cart
+2026-03-09 15:58:09 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 15:58:09 [INFO]: Login successful for username: Tesst
+2026-03-09 15:58:13 [INFO]: Product 69ac308a6b95d755cf8498a5 added to cart
+2026-03-09 16:00:07 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 16:00:07 [INFO]: Login successful for username: Tesst
+2026-03-09 16:09:51 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 16:09:52 [INFO]: Login successful for username: Tesst
+2026-03-09 16:09:56 [INFO]: Product 69ac30ad6b95d755cf8498a6 added to cart
+2026-03-09 16:10:11 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 16:10:11 [INFO]: Login successful for username: Tesst
+2026-03-09 16:10:16 [INFO]: Product 69ac30ad6b95d755cf8498a6 added to cart
+2026-03-09 16:15:11 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 16:15:11 [INFO]: Login successful for username: Tesst
+2026-03-09 16:15:16 [INFO]: Product 69ac30ad6b95d755cf8498a6 added to cart
+2026-03-09 16:22:45 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 16:22:45 [INFO]: Login successful for username: Tesst
+2026-03-09 16:22:49 [INFO]: Product 69ac30ad6b95d755cf8498a6 added to cart
+2026-03-09 16:29:52 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 16:29:53 [INFO]: Login successful for username: Tesst
+2026-03-09 16:29:56 [INFO]: Product 69ac30ad6b95d755cf8498a6 added to cart
+2026-03-09 16:36:12 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 16:36:12 [INFO]: Login successful for username: Tesst
+2026-03-09 16:36:17 [INFO]: Product 69ac30ad6b95d755cf8498a6 added to cart
+2026-03-09 17:56:29 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 17:56:29 [INFO]: Login successful for username: Tesst
+2026-03-09 17:56:34 [INFO]: Product 69ac308a6b95d755cf8498a5 added to cart
+2026-03-09 18:29:42 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 18:29:42 [INFO]: Login successful for username: Tesst
+2026-03-09 18:29:47 [INFO]: Product 69ac30ad6b95d755cf8498a6 added to cart
+2026-03-09 18:37:36 [INFO]: 400 Login attempt for username: Tesst
+2026-03-09 18:37:36 [INFO]: Login successful for username: Tesst
+2026-03-09 18:37:44 [INFO]: Product 69ac308a6b95d755cf8498a5 added to cart

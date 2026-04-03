@@ -1,0 +1,109 @@
+<div class="main-content">
+  <div class="cart-container">
+    <h2>Cart</h2>
+    <p>Loading cart items...</p>
+  </div>
+</div>
+
+<script>
+const cartContainer = document.querySelector(".cart-container");
+function getTokenOrRedirect() {
+  const token = localStorage.getItem("token");
+  if (!token) {
+    alert("Please login first");
+    window.location.href = "/auth/login";
+    return null;
+  }
+  return token;
+}
+
+function getImagePath(imageUrl) {
+  if (!imageUrl) return "";
+  if (imageUrl.startsWith("/uploads/")) return imageUrl;
+  return "/uploads/images/" + imageUrl;
+}
+
+async function loadCart() {
+  const token = getTokenOrRedirect();
+  if (!token) return;
+  try {
+    const res = await fetch("/cart/items", {
+      headers: {
+        Authorization: "Bearer " + token
+      }
+    });
+    const data = await res.json();
+    if (!res.ok) {
+      alert(data.message || "Failed to load cart items");
+      if (res.status === 401) {
+        localStorage.removeItem("token");
+        window.location.href = "/auth/login";
+      }
+      return;
+    }
+    const cartItems = Array.isArray(data.cart) ? data.cart : [];
+    if (cartItems.length === 0) {
+      cartContainer.innerHTML = `
+        <h2>Cart</h2>
+        <p>Your cart is empty.</p>
+      `;
+      return;
+    }
+    let html = "<h2>Cart</h2>";
+    cartItems.forEach(item => {
+      html += `
+        <div class="cart-item" data-id="${item._id}">
+          <img src="${getImagePath(item.imageUrl)}" class="cart-image" alt="${item.name}">
+          <div class="cart-details">
+            <p><strong>Name:</strong> ${item.name}</p>
+            <p><strong>Price:</strong> &#8377;${item.price}</p>
+            <p><strong>Quantity:</strong> ${item.quantity}</p>
+          </div>
+          <button class="remove-btn" onclick="removeItem('${item._id}')">Remove</button>
+        </div>
+        <hr>
+      `;
+    });
+    html += `
+      <div class="cart-footer">
+        <p class="total">Total Amount: &#8377;${data.totalAmount}</p>
+        <button class="checkout-btn" onclick="checkoutCart()">Checkout</button>
+      </div>
+    `;
+    cartContainer.innerHTML = html;
+  } catch (err) {
+    console.error(err);
+    alert("Failed to load cart items");
+  }
+}
+
+async function removeItem(cartId) {
+  const token = getTokenOrRedirect();
+  if (!token) return;
+  const res = await fetch("/cart/remove/" + cartId, {
+    method: "DELETE",
+    headers: {
+      Authorization: "Bearer " + token
+    }
+  });
+  const data = await res.json();
+  alert(data.message);
+  loadCart();
+}
+
+async function checkoutCart() {
+  const token = getTokenOrRedirect();
+  if (!token) return;
+  const res = await fetch("/cart/checkout", {
+    method: "POST",
+    headers: {
+      Authorization: "Bearer " + token
+    }
+  });
+  const data = await res.json();
+  alert(data.message);
+  loadCart();
+}
+loadCart();
+
+</script>

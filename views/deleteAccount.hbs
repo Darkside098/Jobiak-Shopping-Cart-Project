@@ -1,0 +1,47 @@
+<div class="auth-container">
+
+<div class="auth-card">
+
+<h2>Delete Account</h2>
+
+<form id="deleteForm">
+
+<div class="form-group">
+<label>Username:</label>
+<input type="text" name="username" required>
+</div>
+
+<button type="submit" class="delete-btn">Delete</button>
+
+</form>
+
+</div>
+
+</div>
+
+<script>
+
+document.getElementById("deleteForm").addEventListener("submit", async function(e){
+
+e.preventDefault();
+
+const username = e.target.username.value;
+
+try{
+
+const res = await fetch(`/auth/delete/${username}`,{
+method:"DELETE"
+});
+
+const data = await res.json();
+
+alert(data.message);
+
+}catch(err){
+console.error(err);
+alert("Delete failed");
+}
+
+});
+
+</script>

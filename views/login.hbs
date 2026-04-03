@@ -1,0 +1,51 @@
+{{!login.hbs}}
+<div class="auth-container">
+<div class="auth-card">
+<h2>Login</h2>
+<div class="form-group">
+<label>Username:</label>
+<input type="text" id="username" required>
+</div>
+
+<div class="form-group">
+<label>Password:</label>
+<input type="password" id="password" required>
+</div>
+
+<div class="account-links">
+<a href="/auth/update-profile">Update profile?</a>
+<a href="/auth/delete-account">Delete account?</a>
+</div>
+
+<button class="login-btn" onclick="loginUser()">Login</button>
+</div>
+</div>
+<script>
+async function loginUser(){
+const username = document.getElementById("username").value;
+const password = document.getElementById("password").value;
+try{
+const res = await fetch("/auth/login",{
+method:"POST",
+headers:{
+"Content-Type":"application/json"
+},
+body:JSON.stringify({
+username,
+password
+})
+});
+const data = await res.json();
+if(data.token){
+localStorage.setItem("token",data.token);
+alert("Login successful");
+window.location.href="/";
+}else{
+alert(data.message);
+}
+}catch(err){
+console.error(err);
+alert("Login failed");
+}
+}
+</script>

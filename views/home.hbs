@@ -1,0 +1,38 @@
+{{!home.hbs}}
+<body>
+
+<div class="main-content">
+
+<div class="products">
+
+{{#each products}}
+
+<div class="product-card">
+
+<img src="/uploads/images/{{imageUrl}}" alt="product">
+
+<p><strong>Name:</strong> {{name}}</p>
+<p><strong>Price:</strong> ₹{{price}}</p>
+
+<p>
+<strong>Availability:</strong>
+{{#if count}}
+In Stock
+{{else}}
+Out of Stock
+{{/if}}
+</p>
+
+<button class="add-cart-btn" onclick="addToCart('{{_id}}')">
+ADD TO CART
+</button>
+
+</div>
+
+{{/each}}
+
+</div>
+
+</div>
+
+</body>
